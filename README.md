@@ -1,4 +1,3 @@
-<p align="center">
   <img alt="Provider Logos" src="./smm/logos.svg" width="100%" />
 </p>
 
@@ -17,10 +16,10 @@
 <br>
 
 <p>
-<a href="https://github.com/Benson Techy MDTechB/benson-techy-md-bot"><img src="https://img.shields.io/github/stars/Benson Techy MDTechB/benson-techy-md-bot?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=FF00A6" /></a>
-<a href="https://github.com/Benson Techy MDTechB/benson-techy-md-bot/network/members"><img src="https://img.shields.io/github/forks/Benson Techy MDTechB/benson-techy-md-bot?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117&color=6f42c1" /></a>
-<a href="https://github.com/Benson Techy MDTechB/benson-techy-md-bot/commits"><img src="https://img.shields.io/github/last-commit/Benson Techy MDTechB/benson-techy-md-bot?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=00d4aa" /></a>
-<a href="LICENSE"><img src="https://img.shields.io/github/license/Benson Techy MDTechB/benson-techy-md-bot?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=0d1117&color=3b82f6" /></a>
+<a href="https://github.com/hanstechy1/BENSON-TECHY-MD"><img src="https://img.shields.io/github/stars/hanstechy1/BENSON-TECHY-MD?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=FF00A6" /></a>
+<a href="https://github.com/hanstechy1/BENSON-TECHY-MD/network/members"><img src="https://img.shields.io/github/forks/hanstechy1/BENSON-TECHY-MD?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117&color=6f42c1" /></a>
+<a href="https://github.com/hanstechy1/BENSON-TECHY-MD/commits"><img src="https://img.shields.io/github/last-commit/hanstechy1/BENSON-TECHY-MD?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=00d4aa" /></a>
+<a href="LICENSE"><img src="https://img.shields.io/github/license/hanstechy1/BENSON-TECHY-MD?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=0d1117&color=3b82f6" /></a>
 </p>
 
 <br>
@@ -37,7 +36,7 @@
 |---|---|
 | [🔐 Get Session ID](#step-1-get-session-id) | [✨ Features](#features) |
 | [🚀 Deploy](#step-2-deploy) | [🎨 Themes](#themes) |
-| [⚙️ Environment Variables](#environment-variables) | [🤝 Connect](#connect-with-Benson Techy MD) |
+| [⚙️ Environment Variables](#environment-variables) | [🤝 Connect](#connect-with-benson-techy-md) |
 
 ---
 
@@ -77,8 +76,8 @@
 
 | Platform | Badge | Notes |
 |:--------:|:-----:|:------|
-| <img src="https://img.shields.io/badge/Benson Techy MD%20Host-Official-FF00A6?style=flat-square&logo=server&logoColor=white" /> | [![Deploy on Benson Techy MD Host](https://img.shields.io/badge/Deploy%20Now-Benson Techy MD%20Host-FF00A6?style=for-the-badge&logo=icloud&logoColor=white)](https://host.Benson Techy MDtech.co.ke/new?template=https%3A%2F%2Fgithub.com%2FBenson Techy MDTechB%2Fbenson-techy-md-bot) | ⭐ Official · Easiest · Optimized |
-| <img src="https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white" /> | [![Deploy on Heroku](https://img.shields.io/badge/Deploy%20Now-Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)](https://www.heroku.com/deploy?template=https%3A%2F%2Fgithub.com%2FBenson Techy MDTechB%2Fbenson-techy-md-bot) | 24/7 uptime · Auto-restart |
+| <img src="https://img.shields.io/badge/Benson Techy MD%20Host-Official-FF00A6?style=flat-square&logo=server&logoColor=white" /> | [![Deploy on Benson Techy MD Host](https://img.shields.io/badge/Deploy%20Now-Benson Techy MD%20Host-FF00A6?style=for-the-badge&logo=icloud&logoColor=white)](https://host.Benson Techy MDtech.co.ke/new?template=https%3A%2F%2Fgithub.com%2Fhanstechy1%2FBENSON-TECHY-MD) | ⭐ Official · Easiest · Optimized |
+| <img src="https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white" /> | [![Deploy on Heroku](https://img.shields.io/badge/Deploy%20Now-Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)](https://www.heroku.com/deploy?template=https%3A%2F%2Fgithub.com%2Fhanstechy1%2FBENSON-TECHY-MD) | 24/7 uptime · Auto-restart |
 | <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" /> | [![Deploy on Railway](https://img.shields.io/badge/Deploy%20Now-Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)](https://railway.com/new) | $5 free credits/month |
 | <img src="https://img.shields.io/badge/Koyeb-121212?style=flat-square&logo=koyeb&logoColor=white" /> | [![Deploy on Koyeb](https://img.shields.io/badge/Deploy%20Now-Koyeb-121212?style=for-the-badge&logo=koyeb&logoColor=white)](https://app.koyeb.com) | Free tier · No cold-starts |
 | <img src="https://img.shields.io/badge/Replit-F26207?style=flat-square&logo=replit&logoColor=white" /> | [![Deploy on Replit](https://img.shields.io/badge/Deploy%20Now-Replit-F26207?style=for-the-badge&logo=replit&logoColor=white)](https://replit.com) | Browser IDE · Edit live |
@@ -88,7 +87,7 @@
 <br>
 
 <details>
-<summary><a href="https://host.Benson Techy MDtech.co.ke/new?template=https%3A%2F%2Fgithub.com%2FBenson Techy MDTechB%2Fbenson-techy-md-bot"><img src="https://img.shields.io/badge/⭐%20BENSON TECHY MD%20HOST-Official%20·%20Easiest%20Setup-FF00A6?style=for-the-badge&logo=icloud&logoColor=white" /></a></summary>
+<summary><a href="https://host.Benson Techy MDtech.co.ke/new?template=https%3A%2F%2Fgithub.com%2Fhanstechy1%2FBENSON-TECHY-MD"><img src="https://img.shields.io/badge/⭐%20BENSON TECHY MD%20HOST-Official%20·%20Easiest%20Setup-FF00A6?style=for-the-badge&logo=icloud&logoColor=white" /></a></summary>
 
 <br>
 
@@ -96,7 +95,7 @@
 
 | Step | Action |
 |:----:|--------|
-| **1** | Click **Deploy Now** → [host.Benson Techy MDtech.co.ke](https://host.Benson Techy MDtech.co.ke/new?template=https://github.com/Benson Techy MDTechB/benson-techy-md-bot) |
+| **1** | Click **Deploy Now** → [host.Benson Techy MDtech.co.ke](https://host.Benson Techy MDtech.co.ke/new?template=https://github.com/hanstechy1/BENSON-TECHY-MD) |
 | **2** | Log in or create a Benson Techy MD Host account |
 | **3** | Fill in `SESSION_ID`, `OWNER_NUMBER`, `BOT_NAME` |
 | **4** | Click **Deploy** — bot goes live in seconds ✅ |
@@ -104,13 +103,13 @@
 </details>
 
 <details>
-<summary><a href="https://www.heroku.com/deploy?template=https%3A%2F%2Fgithub.com%2FBenson Techy MDTechB%2Fbenson-techy-md-bot"><img src="https://img.shields.io/badge/🟣%20HEROKU-24/7%20Uptime%20·%20Auto--Restart-430098?style=for-the-badge&logo=heroku&logoColor=white" /></a></summary>
+<summary><a href="https://www.heroku.com/deploy?template=https%3A%2F%2Fgithub.com%2Fhanstechy1%2FBENSON-TECHY-MD"><img src="https://img.shields.io/badge/🟣%20HEROKU-24/7%20Uptime%20·%20Auto--Restart-430098?style=for-the-badge&logo=heroku&logoColor=white" /></a></summary>
 
 <br>
 
 | Step | Action |
 |:----:|--------|
-| **1** | Open the [Deploy to Heroku](https://www.heroku.com/deploy?template=https://github.com/Benson Techy MDTechB/benson-techy-md-bot) button (no fork needed) |
+| **1** | Open the [Deploy to Heroku](https://www.heroku.com/deploy?template=https://github.com/hanstechy1/BENSON-TECHY-MD) button (no fork needed) |
 | **2** | Enter an **app name in lowercase** — Heroku rejects names with uppercase letters, so keep the prefilled `benson-techy-md` or add a suffix like `benson-techy-md-yourname` |
 | **3** | Fill in `SESSION_ID`, `OWNER_NUMBER`, `BOTNAME` |
 | **4** | Click **Deploy App** — wait ~2 minutes |
@@ -125,7 +124,7 @@
 | Symptom | Cause | Fix |
 |:--------|:------|:----|
 | `App creation failed. Please ensure you have valid values in the above form fields.` | The app name is uppercase, invalid, or already taken | Use a lowercase name such as `benson-techy-md-nexus` |
-| `The content of app.json is not valid` / `app.json is not valid JSON` | Heroku could not fetch or validate the manifest | Deploy with the exact URL `https://www.heroku.com/deploy?template=https://github.com/Benson Techy MDTechB/benson-techy-md-bot` — no `.git` suffix, no `/tree/main` |
+| `The content of app.json is not valid` / `app.json is not valid JSON` | Heroku could not fetch or validate the manifest | Deploy with the exact URL `https://www.heroku.com/deploy?template=https://github.com/hanstechy1/BENSON-TECHY-MD` — no `.git` suffix, no `/tree/main` |
 | `No PostgreSQL auth URL found (DATABASE_URL or BENSON TECHY MD_AUTH_DATABASE_URL)` in the logs | No Heroku Postgres is attached, so the WhatsApp session is lost on every restart | `heroku addons:create heroku-postgresql:essential-0 -a <app>` then `heroku dyno:restart -a <app>` |
 | `Socket initialization error: The value of "size" is out of range ... Received NaN` | Baileys failed while building the WhatsApp socket (corrupt or incompatible auth state, or an unsupported Node runtime) | Look for the `[socket-init] stack:` lines in `heroku logs --tail` — they point at the exact call — and confirm the dyno runs Node 20+ with `heroku run node -v -a <app>` |
 
@@ -144,7 +143,7 @@ heroku run bash -a <app>                         # then: cat logs/errors_$(date 
 
 | Step | Action |
 |:----:|--------|
-| **1** | [Fork the repo](https://github.com/Benson Techy MDTechB/benson-techy-md-bot/fork) to your GitHub |
+| **1** | [Fork the repo](https://github.com/hanstechy1/BENSON-TECHY-MD/fork) to your GitHub |
 | **2** | Go to [railway.app](https://railway.app) → **New Project → Deploy from GitHub** |
 | **3** | Select your forked repo |
 | **4** | Open **Variables** tab → add `SESSION_ID`, `OWNER_NUMBER`, `BOT_NAME` |
@@ -159,9 +158,9 @@ heroku run bash -a <app>                         # then: cat logs/errors_$(date 
 
 | Step | Action |
 |:----:|--------|
-| **1** | [Fork the repo](https://github.com/Benson Techy MDTechB/benson-techy-md-bot/fork) to your GitHub |
+| **1** | [Fork the repo](https://github.com/hanstechy1/BENSON-TECHY-MD/fork) to your GitHub |
 | **2** | Go to [app.koyeb.com](https://app.koyeb.com) → **Create App → GitHub** |
-| **3** | Select your fork · Set **Run command** to `node Benson Techy MD.js` |
+| **3** | Select your fork · Set **Run command** to `npm start` |
 | **4** | Add `SESSION_ID`, `OWNER_NUMBER`, `BOT_NAME` under **Environment Variables** |
 | **5** | Click **Deploy** → check logs for `✅ Connected to WhatsApp` |
 
@@ -190,8 +189,8 @@ heroku run bash -a <app>                         # then: cat logs/errors_$(date 
 
 ```bash
 # Clone & Install
-git clone https://github.com/Benson Techy MDTechB/benson-techy-md-bot.git
-cd benson-techy-md-bot
+git clone https://github.com/hanstechy1/BENSON-TECHY-MD.git
+cd BENSON-TECHY-MD
 npm install
 
 # Configure
@@ -199,13 +198,13 @@ cp config.env.example config.env
 # → Fill in SESSION_ID, OWNER_NUMBER, etc.
 
 # Start
-node Benson Techy MD.js
+npm start
 ```
 
 **Keep running 24/7 with PM2:**
 ```bash
 npm install -g pm2
-pm2 start Benson Techy MD.js --name benson-techy-md
+pm2 start index.js --name benson-techy-md
 pm2 save && pm2 startup
 ```
 
@@ -477,7 +476,7 @@ Any command can show its usage with either `.help <command>` or `<prefix><comman
 
 ---
 
-<a id="connect-with-Benson Techy MD"></a>
+<a id="connect-with-benson-techy-md"></a>
 ## 🤝 Connect With Benson Techy MD
 
 <div align="center">
@@ -502,8 +501,8 @@ Any command can show its usage with either `.help <command>` or `<prefix><comman
 <table>
   <tr>
     <td align="center">
-      <a href="https://github.com/Benson Techy MDTechB">
-        <img src="https://github.com/Benson Techy MDTechB.png?size=100" width="90" style="border-radius:50%"/><br>
+      <a href="https://github.com/hanstechy1">
+        <img src="https://github.com/hanstechy1.png?size=100" width="90" style="border-radius:50%"/><br>
         <b>Benson Techy MD</b><br>
         <sub>Creator & Lead Dev</sub>
       </a>
@@ -526,9 +525,9 @@ Any command can show its usage with either `.help <command>` or `<prefix><comman
 
 <div align="center">
 
-[![Forks](https://img.shields.io/github/forks/Benson Techy MDTechB/benson-techy-md-bot?style=for-the-badge&logo=github&logoColor=white&label=Forks)](https://github.com/Benson Techy MDTechB/benson-techy-md-bot/network/members)
+[![Forks](https://img.shields.io/github/forks/hanstechy1/BENSON-TECHY-MD?style=for-the-badge&logo=github&logoColor=white&label=Forks)](https://github.com/hanstechy1/BENSON-TECHY-MD/network/members)
 
-[![Stars](https://img.shields.io/github/stars/Benson Techy MDTechB/benson-techy-md-bot?style=for-the-badge&logo=github&logoColor=white&label=Stars)](https://github.com/Benson Techy MDTechB/benson-techy-md-bot)
+[![Stars](https://img.shields.io/github/stars/hanstechy1/BENSON-TECHY-MD?style=for-the-badge&logo=github&logoColor=white&label=Stars)](https://github.com/hanstechy1/BENSON-TECHY-MD)
 
 </div>
 
@@ -538,7 +537,7 @@ Any command can show its usage with either `.help <command>` or `<prefix><comman
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Benson Techy MD%20Tech%20Inc&fontSize=28&fontColor=fff&animation=twinkling" width="100%"/>
 
-**Built with purpose by [Benson Techy MD Inc](https://github.com/Benson Techy MDTechB)**
+**Built with purpose by [Benson Techy MD Inc](https://github.com/hanstechy1)**
 
 `BENSON TECHY MD BOT — 1,400+ commands. One scan. Unlimited possibilities.`
 
