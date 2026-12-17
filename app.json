@@ -1,0 +1,26 @@
+{
+  "name": "benson-techy-md-bot",
+  "description": "BENSON TECHY MD WhatsApp bot",
+  "repository": "https://github.com/hanstechy1/BENSON-TECHY-MD",
+  "stack": "heroku-24",
+  "env": {
+    "SESSION_ID": {
+      "description": "Optional WhatsApp session payload",
+      "required": false
+    },
+    "OWNER_NUMBER": {
+      "description": "Bot owner phone number without + or spaces",
+      "required": false
+    },
+    "PREFIX": {
+      "description": "Bot command prefix",
+      "value": ".",
+      "required": true
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-nodejs"
+    }
+  ]
+}

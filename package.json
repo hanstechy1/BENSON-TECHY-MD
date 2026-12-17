@@ -1,0 +1,16 @@
+{
+  "name": "benson-techy-md",
+  "version": "4.0.0",
+  "description": "BENSON TECHY MD WhatsApp bot",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
